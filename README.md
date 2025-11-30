@@ -21,7 +21,6 @@ Una calculadora funcional y elegante con:
 - Operaciones básicas: suma, resta, multiplicación y división
 - Botón para borrar el último carácter
 - Botón para limpiar toda la pantalla
-- Diseño moderno con tema oscuro
 
 **Archivos:** `Calculadora/index.html`, `Calculadora/style.css`, `Calculadora/script.js`
 
@@ -33,7 +32,6 @@ Un contador de puntos para partidas de ping pong que incluye:
 - Selector de puntaje objetivo (3-11 puntos)
 - Indicador visual del ganador (verde) y perdedor (rojo)
 - Botón de reset para nueva partida
-- Diseño responsive con Bulma CSS
 
 **Archivos:** `Ping_pong/index.html`, `Ping_pong/starter.js`
 
